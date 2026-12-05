@@ -1,0 +1,6 @@
+{
+  "name": "KHEDMA CHECK",
+  "description": "AI-powered employment verification, job-offer risk analysis, company lookup, and recruitment website safety platform. Before You Apply. Before You Trust. Check It.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
